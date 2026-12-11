@@ -248,8 +248,8 @@
 
 | Rank | Repository | 14-Day Views | Unique Visitors | Stars | Tech Stack | Highlights |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 🥇 | **[Ghostnet](https://github.com/Ojaswin30/Ghostnet)** | `60` | `4` | ⭐ `0` | <code>TypeScript</code> | Engineering project focusing on distributed systems and AI architecture. |
-| 🥈 | **[pdf-to-fhir-pipeline](https://github.com/Ojaswin30/pdf-to-fhir-pipeline)** | `3` | `3` | ⭐ `3` | <code>Python</code> | A pipeline that uses Optical Character Recognition (OCR) to extract structured data from uns... |
+| 🥇 | **[Ghostnet](https://github.com/Ojaswin30/Ghostnet)** | `57` | `4` | ⭐ `0` | <code>TypeScript</code> | Engineering project focusing on distributed systems and AI architecture. |
+| 🥈 | **[pdf-to-fhir-pipeline](https://github.com/Ojaswin30/pdf-to-fhir-pipeline)** | `7` | `4` | ⭐ `3` | <code>Python</code> | A pipeline that uses Optical Character Recognition (OCR) to extract structured data from uns... |
 | 🥉 | **[Brain-Tumor-Detector](https://github.com/Ojaswin30/Brain-Tumor-Detector)** | `3` | `2` | ⭐ `0` | <code>Python</code> | This code detects brain tumors in MRI images using a pre-trained model. The user provides th... |
 | 4 | **[whatsnext-salesforce-crm](https://github.com/Ojaswin30/whatsnext-salesforce-crm)** | `2` | `1` | ⭐ `0` | <code>Apex</code> | Salesforce CRM project to automate order management, stock tracking, and dealer assignment f... |
 | 5 | **[Leetcode](https://github.com/Ojaswin30/Leetcode)** | `2` | `1` | ⭐ `0` | <code>C++</code> | This repository will contain all the Leetcode questions solved by me with all explanation |

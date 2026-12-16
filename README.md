@@ -248,8 +248,8 @@
 
 | Rank | Repository | 14-Day Views | Unique Visitors | Stars | Tech Stack | Highlights |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 🥇 | **[Ghostnet](https://github.com/Ojaswin30/Ghostnet)** | `55` | `4` | ⭐ `0` | <code>TypeScript</code> | Engineering project focusing on distributed systems and AI architecture. |
-| 🥈 | **[docker-journey](https://github.com/Ojaswin30/docker-journey)** | `26` | `2` | ⭐ `0` | <code>Shell</code> | Engineering project focusing on distributed systems and AI architecture. |
+| 🥇 | **[Ghostnet](https://github.com/Ojaswin30/Ghostnet)** | `43` | `4` | ⭐ `0` | <code>TypeScript</code> | Engineering project focusing on distributed systems and AI architecture. |
+| 🥈 | **[docker-journey](https://github.com/Ojaswin30/docker-journey)** | `27` | `2` | ⭐ `0` | <code>Shell</code> | Engineering project focusing on distributed systems and AI architecture. |
 | 🥉 | **[pdf-to-fhir-pipeline](https://github.com/Ojaswin30/pdf-to-fhir-pipeline)** | `6` | `3` | ⭐ `3` | <code>Python</code> | A pipeline that uses Optical Character Recognition (OCR) to extract structured data from uns... |
 | 4 | **[Brain-Tumor-Detector](https://github.com/Ojaswin30/Brain-Tumor-Detector)** | `3` | `2` | ⭐ `0` | <code>Python</code> | This code detects brain tumors in MRI images using a pre-trained model. The user provides th... |
 | 5 | **[Idempotent-Payments-Ledger-API](https://github.com/Ojaswin30/Idempotent-Payments-Ledger-API)** | `1` | `1` | ⭐ `0` | <code>Java</code> | Engineering project focusing on distributed systems and AI architecture. |

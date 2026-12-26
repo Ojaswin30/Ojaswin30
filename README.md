@@ -250,9 +250,9 @@
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
 | 🥇 | **[docker-journey](https://github.com/Ojaswin30/docker-journey)** | `26` | `1` | ⭐ `0` | <code>Shell</code> | Engineering project focusing on distributed systems and AI architecture. |
 | 🥈 | **[fantastic-garbanzo](https://github.com/Ojaswin30/fantastic-garbanzo)** | `15` | `1` | ⭐ `0` | <code>General</code> | game ig |
-| 🥉 | **[pdf-to-fhir-pipeline](https://github.com/Ojaswin30/pdf-to-fhir-pipeline)** | `4` | `1` | ⭐ `3` | <code>Python</code> | A pipeline that uses Optical Character Recognition (OCR) to extract structured data from uns... |
-| 4 | **[SmartSuggest](https://github.com/Ojaswin30/SmartSuggest)** | `2` | `1` | ⭐ `0` | <code>Java</code> | A next-generation AI agent that lives on-device—always available, context-aware, and proacti... |
-| 5 | **[Brain-Tumor-Detector](https://github.com/Ojaswin30/Brain-Tumor-Detector)** | `1` | `1` | ⭐ `0` | <code>Python</code> | This code detects brain tumors in MRI images using a pre-trained model. The user provides th... |
+| 🥉 | **[SmartSuggest](https://github.com/Ojaswin30/SmartSuggest)** | `2` | `1` | ⭐ `0` | <code>Java</code> | A next-generation AI agent that lives on-device—always available, context-aware, and proacti... |
+| 4 | **[Brain-Tumor-Detector](https://github.com/Ojaswin30/Brain-Tumor-Detector)** | `1` | `1` | ⭐ `0` | <code>Python</code> | This code detects brain tumors in MRI images using a pre-trained model. The user provides th... |
+| 5 | **[Product-Recommender](https://github.com/Ojaswin30/Product-Recommender)** | `1` | `1` | ⭐ `0` | <code>Jupyter Notebook</code> | Engineering project focusing on distributed systems and AI architecture. |
 
 <div align="right"><sub>*Auto-updated daily via GitHub Actions • Powered by GitHub Traffic API*</sub></div>
 
